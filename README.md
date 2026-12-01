@@ -1,4 +1,4 @@
-Hi, I'm Fawaz Salami 
+## Hi, I'm Fawaz Salami 
 
 Data Analyst | Business Intelligence Enthusiast | Data-Driven Problem Solver
 
@@ -6,7 +6,7 @@ I'm a Data Analyst passionate about transforming raw data into meaningful insigh
 
 I enjoy exploring datasets, identifying trends and patterns, solving business problems, and presenting insights through data visualization and reporting.
 
-Technical Skills
+## Technical Skills
 
 Microsoft Excel: Data Cleaning, Analysis, Pivot Tables, Dashboards
 
@@ -18,7 +18,7 @@ Python: Data Analysis, Pandas, NumPy and Jupyter Notebook
 
 Power Query: Data Transformation and Preparation
 
- Areas of Interest
+ ## Areas of Interest
 
 Business Intelligence
 
@@ -34,7 +34,7 @@ Data-Driven Decision Making
 
 Continuously improving my analytical and technical skills through practical projects, real-world datasets, and hands-on problem-solving.
 
- My Goal
+ ## My Goal
 
 To leverage data analytics and business intelligence to uncover actionable insights, solve business challenges, and create measurable value for organizations.
 
